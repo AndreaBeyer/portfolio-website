@@ -66,3 +66,5 @@ footer .eyebrow{color:#d2c8ff}.footer .actions{margin:0}
 @media print{.print-contact{display:block;margin-bottom:6pt;font-size:8pt}.card a{display:inline;font-size:8pt}.card a span{display:none}}
 .portrait img{height:auto;aspect-ratio:640/760}
 @media(max-width:34rem){.portrait{grid-row:auto;width:min(9rem,100%);margin-top:.25rem}.portrait figcaption{display:none}.hero{padding-block:2rem}}
+.portrait-crop{overflow:hidden;border-radius:1rem}
+.portrait-crop img{border-radius:0;transform-origin:50% 20%;transform:translate(-9%,2%) scale(1.22)}
